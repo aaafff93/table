@@ -1,0 +1,25 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-bg-accent: #f5f5f5;
+  --color-success: #22873b;
+  --color-success-light: #ecf7e7;
+  --color-warning: #ff0f01;
+  --color-warning-light: #fee6e6;
+  --color-info: #edf8ff;
+  --font-size-base: 1em;
+  --font-weight-normal: 400;
+  --font-weight-bold: 600;
+}
+
+body {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-normal);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}

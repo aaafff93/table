@@ -1,0 +1,41 @@
+.table {
+    width: 100%;
+    border-spacing: 0.3em;
+}
+
+.table tr {
+    cursor: pointer;
+}
+
+.table td {
+    text-align: right;
+    padding: 0.7em 1em;
+    background-color: var(--color-bg-accent);
+}
+
+.table th {
+    padding: 0.7em 1em;
+    text-align: center;
+    cursor: auto;
+    background-color: var(--color-bg-accent);
+    font-weight: var(--font-weight-normal);
+}
+
+.table td:first-child {
+    text-align: left;
+}
+
+table td:nth-child(2),
+table th:nth-child(2) {
+    background-color: var(--color-info);
+}
+
+.expandedWrapper {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.expandedRow td {
+    padding: 0;
+    background-color: transparent;
+}

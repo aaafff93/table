@@ -1,0 +1,32 @@
+.cell {
+    display: inline-flex;
+    gap: 0.7em;
+}
+
+table td.positive {
+    background-color: var(--color-success-light);
+}
+
+table td.negative {
+    background-color: var(--color-warning-light);
+}
+
+table td.neutral {
+    background-color: var(--color-bg-accent);
+}
+
+.diff {
+    font-weight: var(--font-weight-bold);
+}
+
+.diff[data-diff='positive'] {
+    color: var(--color-success);
+}
+
+.diff[data-diff='negative'] {
+    color: var(--color-warning);
+}
+
+.diff[data-diff='neutral'] {
+    color: var(--color-success);
+}
